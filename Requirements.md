@@ -6,7 +6,7 @@
 
 ## Frameworks
 The following frameworks are required and should be callable by 'modules.{framework_name}'. 
-- [https://github.com/cheeriojs/cheerio](cheerio)
+- [cheerio](https://github.com/cheeriojs/cheerio)
 
 ## Custom
 These custom implementations are required:
