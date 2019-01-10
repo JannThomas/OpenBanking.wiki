@@ -1,8 +1,9 @@
-# Type: RemoteAccount
+# Type: Account
 
 ## Structure
 | Key | Type | Description | Optional |
 | :---: | :---: | :---: | :---: |
 | name | String | The name. | yes |
-| iban | IBAN | The IBAN. | yes |
-| bic | BIC | The BIC. | yes |
+| type | AccountType | The name. | yes |
+
+More values are defined by the account type.
