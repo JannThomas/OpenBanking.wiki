@@ -7,5 +7,4 @@
 | otherParty | Account | The other account involved in this transaction. | no |
 | date | Date | The date of the transaction. | yes |
 | valueDate | Date | The value date of the transaction. | yes |
-| reference | String | The reference identifier. | yes |
-| reason | String | The reason. | yes |
+| additionalInformation | Dictionary<String, String> | Storage for additional information. | yes |
