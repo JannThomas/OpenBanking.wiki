@@ -4,8 +4,7 @@
 | Key | Type | Description | Optional |
 | :---: | :---: | :---: | :---: |
 | amount | MoneyAmount | The amount. | no |
-| type | TransactionType | The type of the transaction. | yes |
-| otherParty | Account | The other account involved in this transaction. | yes |
+| otherParty | Account | The other account involved in this transaction. | no |
 | date | Date | The date of the transaction. | yes |
 | valueDate | Date | The value date of the transaction. | yes |
 | reference | String | The reference identifier. | yes |
