@@ -1,14 +1,12 @@
-# Requirements
-
-## Basic
+# Basic
 * fetch
 * RegExp
 
-## Frameworks
+# Frameworks
 The following frameworks are required and should be callable by 'modules.{framework_name}'. 
 - [cheerio](https://github.com/cheeriojs/cheerio)
 
-## Custom
+# Custom
 These custom implementations are required:
 
-### Functions
+## Functions
