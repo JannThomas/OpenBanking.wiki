@@ -7,5 +7,5 @@ The values below the types are the values added to the `details`.
 ### IBAN
 | Key | Type | Description | Optional |
 | :---: | :---: | :---: | :---: |
-| iban | IBAN | The IBAN. | no |
-| bic | BIC | The BIC. | yes |
+| iban | [[IBAN |Type:-IBAN]] | The IBAN. | no |
+| bic | [[BIC |Type:-BIC]] | The BIC. | yes |
