@@ -1,6 +1,4 @@
-# Type: UserAccount
-
-## Structure
+# Structure
 | Key | Type | Description | Optional |
 | :---: | :---: | :---: | :---: |
 | account | Account | The account. | no |
