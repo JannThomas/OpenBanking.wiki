@@ -10,4 +10,4 @@ A currency can be represented in 2 ways:
 | name | String | The name. | no |
 | symbol | String | The symbol. | no |
 | conversionRate | Double | The rate for the conversion. | yes |
-| conversionBasis | [[Account \|Type:-Currency]] | The basis for the conversion. | yes |
+| conversionBasis | [[Currency \|Type:-Currency]] | The basis for the conversion. | yes |
