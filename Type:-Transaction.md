@@ -1,6 +1,4 @@
-# Type: Transaction
-
-## Structure
+# Structure
 | Key | Type | Description | Optional |
 | :---: | :---: | :---: | :---: |
 | amount | [[MoneyAmount \|Type:-MoneyAmount]] | The amount. | no |
