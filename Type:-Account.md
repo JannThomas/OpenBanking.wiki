@@ -1,6 +1,4 @@
-# Type: Account
-
-## Structure
+# Structure
 | Key | Type | Description | Optional |
 | :---: | :---: | :---: | :---: |
 | name | String | The name. | yes |
