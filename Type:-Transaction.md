@@ -6,4 +6,7 @@
 | reason | String | The reason. | yes |
 | date | [[Date \|Type:-Date]] | The date. | yes |
 | valueDate | [[Date \|Type:-Date]] | The value date. | yes |
-| additionalInformation | Dictionary<String, String> | Storage for additional information. This might be displayed to the user and should be in human-readable format. | yes |
+| additionalInformation | Dictionary<String, String> | Storage for additional information. | yes |
+
+## additionalInformation
+This might be displayed to the user and should be in human-readable format.
