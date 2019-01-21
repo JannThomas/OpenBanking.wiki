@@ -2,7 +2,7 @@
 | Key | Type | Description | Optional |
 | :---: | :---: | :---: | :---: |
 | name | String | The name. | yes |
-| type | [[AccountType \|Type:-AccountType]] | The name. | yes |
+| type | [[AccountType \|Type:-AccountType]] | The type. | yes |
 | details | Dictionary<String, String> | The details. | yes |
 
-More values are defined by the account type.
+Details values are defined by the account type.
