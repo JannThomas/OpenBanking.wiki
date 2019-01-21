@@ -2,6 +2,7 @@
 | Key | Type | Description | Optional |
 | :---: | :---: | :---: | :---: |
 | account | [[Account \|Type:-Account]] | The account. | no |
+| currency | [[Currency \|Type:-Currency]] | The currency. | no |
 | balance | [[MoneyAmount \|Type:-MoneyAmount]] | The current balance. | yes |
 | notedSales | [[MoneyAmount \|Type:-MoneyAmount]] | The noted sales. | yes |
 | overdraftFacility | [[MoneyAmount \|Type:-MoneyAmount]] | The overdraft facility. | yes |
