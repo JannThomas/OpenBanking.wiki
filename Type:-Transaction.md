@@ -8,7 +8,4 @@
 | date | [[Date \|Type:-Date]] | The date. | no |
 | isBooked | Bool | Whether the transaction is already booked or only expected. Default value is `true`. | yes |
 | valueDate | [[Date \|Type:-Date]] | The value date. | yes |
-| additionalInformation | Dictionary<String, String> | Storage for additional information. | yes |
-
-## additionalInformation
-This might be displayed to the user and should be in human-readable format.
+| additionalInformation | Dictionary<String, String> | Storage for additional information. This might be displayed to the user and should be in human-readable format. | yes |
