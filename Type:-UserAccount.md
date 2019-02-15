@@ -8,6 +8,7 @@
 | overdraftFacility | [[MoneyAmount \|Type:-MoneyAmount]] | The overdraft facility. | yes |
 | availableAmount | [[MoneyAmount \|Type:-MoneyAmount]] | The amount currently available. | yes |
 | transactions | Array<[[Transaction \|Type:-Transaction]]> | The transactions. | yes |
+| supportedActions | Array<[[Action \|Type:-Action]]> | The supported actions. | yes |
 
 ## transactions
 This might not be all transactions. Do not completely overwrite already fetched transactions with this.
